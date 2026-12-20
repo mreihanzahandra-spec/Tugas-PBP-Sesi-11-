@@ -1,0 +1,13 @@
+{
+  "users": [],
+  "activities": [
+    {
+      "id": 1,
+      "title": "Seminar Teknologi Web",
+      "description": "Pengenalan REST API dengan Node.js dan Express",
+      "date": "2026-12-30",
+      "quota": 50,
+      "participants": []
+    }
+  ]
+}
